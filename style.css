@@ -1,0 +1,56 @@
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 20px;
+}
+
+.video-grid iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+.end-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr, 1fr, 1fr));
+    gap: 20px;
+    background-color: #3F0D12;
+    color: #fff;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.end-card:hover {
+    background-color: #175676;
+}
+body {
+    font-family: "Exile", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #DB222A;
+    color: #175676;
+}
+
+p {
+    font-family: "Exile", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Caveat", cursive;
+}
+
+.Background {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #DB222A;
+    color: #175676;
+    text-align: center;
+}
