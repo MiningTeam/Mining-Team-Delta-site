@@ -79,6 +79,10 @@ h6 {
     color: #2587ad;
     text-align: center;
 }
+.Portal-Masters ul {
+    list-style: none;
+    padding: 0;
+}
 .audio-files {
     font-family: Arial, sans-serif;
     margin: 0;
