@@ -2,6 +2,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 20px;
+    padding: 10px;
 }
 
 .video-grid iframe {
@@ -13,8 +14,8 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr, 1fr, 1fr));
     gap: 20px;
-    background-color: #3F0D12;
-    color: #fff;
+    background-color: #00fff7;
+    color: #2587ad;
     padding: 10px;
     margin: 10px 0;
     text-align: center;
@@ -29,8 +30,8 @@ body {
     font-family: "Exile", serif;
     margin: 0;
     padding: 0;
-    background-color: #DB222A;
-    color: #175676;
+    background-color: #209226;
+    color: #2587ad;
 }
 
 p {
@@ -43,14 +44,61 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Caveat", cursive;
+    font-family: "Caveat", serif;
 }
 
 .Background {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #DB222A;
-    color: #175676;
+    background-color: #00fff7;
+    color: #2587ad;
     text-align: center;
+}
+.Start {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #00fff7;
+    color: #2587ad;
+    text-align: center;
+}
+.Background h2 {
+    margin: 0;
+    padding: 20px;
+}
+.Start h1 {
+    margin: 0;
+    padding: 20px;
+}
+.Portal-Masters {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #00fff7;
+    color: #2587ad;
+    text-align: center;
+}
+.audio-files {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #00fff7;
+    color: #2587ad;
+    text-align: center;
+}
+.audio-files h1 {
+    margin: 0;
+    padding: 20px;
+}
+.audio-files p {
+    font-family: "Exile", serif;
+}
+.audio-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #00fff7;
 }
